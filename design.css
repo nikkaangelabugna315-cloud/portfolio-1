@@ -1,0 +1,81 @@
+/* ===== Navigation Visuals ===== */
+.navigation {
+    background: rgba(77, 76, 76, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(36, 48, 66, 0.189);
+}
+
+.nav-logo span {
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #000000, #151618ad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-link {
+    color: #2a2e34;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #6c5656d4;
+    background: rgba(59, 130, 246, 0.1);
+    transform: translateY(-1px);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #111112, #3b82f6);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+.nav-link:hover::after {
+    width: 80%;
+}
+
+.nav-link.active {
+    color: #212326;
+    background: rgba(0, 0, 0, 0.1);
+}
+.nav-link.active::after {
+    width: 80%;
+}
+
+/* ===== Hero Section Visuals ===== */
+.hero {
+    background: rgba(39, 40, 44, 0.288);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 40px rgba(9, 9, 9, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.headline {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #070707, #3b82f6, #87ceeb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero .subheadline {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #0e0f11;
+    line-height: 1.6;
+}
+
+.hero sample {
+    color: rgb(22, 26, 26);
+}
